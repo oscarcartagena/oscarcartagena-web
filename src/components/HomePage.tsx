@@ -313,12 +313,10 @@ export default function HomePage({ locale, posts }: { locale: Locale; posts: Pos
         </div>
       </section>
 
-      <section id="quien-soy" className="pt-16 pb-10">
-        <div className="site-container">
-          <h1 className="section-title text-ink">{t.who}</h1>
-        </div>
-        <div className="mt-8 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_min(34vw,460px)]">
-          <div className="site-container lg:mr-0 lg:max-w-none lg:pl-[max(1rem,calc((100vw-1140px)/2))] lg:pr-8 text-[18px] leading-[1.85] space-y-6">
+      <section id="quien-soy" className="site-container pt-16 pb-10">
+        <h1 className="section-title text-ink">{t.who}</h1>
+        <div className="mt-8 grid items-start gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10">
+          <div className="order-2 lg:order-1 text-[18px] leading-[1.85] space-y-6">
             <p>{t.p1}</p>
             <p>{t.p2}</p>
             <p>{t.p3}</p>
@@ -331,13 +329,14 @@ export default function HomePage({ locale, posts }: { locale: Locale; posts: Pos
               {t.linkedin}
             </a>
           </div>
-          <div className="relative ml-auto h-[320px] w-[min(100%,280px)] lg:ml-0 lg:h-[640px] lg:w-full">
+          <div className="order-1 lg:order-2">
             <Image
               src="/images/2024/03/congreso-futuro-charla-oscar.png"
-              alt=""
-              fill
-              className="object-cover object-right"
-              sizes="(min-width: 1024px) 34vw, 280px"
+              alt="Oscar Cartagena en Congreso Futuro"
+              width={1600}
+              height={1200}
+              className="w-full h-auto"
+              sizes="(min-width: 1024px) 40vw, 100vw"
             />
           </div>
         </div>
@@ -350,7 +349,7 @@ export default function HomePage({ locale, posts }: { locale: Locale; posts: Pos
       </section>
 
       <section id="rageketing" className="bg-[#FF2800] py-20 text-black">
-        <div className="site-container grid lg:grid-cols-[1.05fr_0.95fr] gap-12 items-center">
+        <div className="site-container grid sm:grid-cols-[minmax(0,1fr)_auto] gap-8 sm:gap-10 items-center">
           <div>
             <h2 className="font-black uppercase leading-[0.82] tracking-tight text-[56px] md:text-[84px]">
               Rage
@@ -372,13 +371,14 @@ export default function HomePage({ locale, posts }: { locale: Locale; posts: Pos
               {t.rageCta}
             </a>
           </div>
-          <div className="relative aspect-[4/5] w-full overflow-hidden border-4 border-black">
+          <div className="w-[180px] sm:w-[200px] lg:w-[220px] mx-auto sm:mx-0 shrink-0 overflow-hidden border-4 border-black">
             <Image
               src="/images/rageketing.jpg"
               alt="Rageketing"
-              fill
-              className="object-cover"
-              sizes="(min-width: 1024px) 40vw, 100vw"
+              width={440}
+              height={550}
+              className="w-full h-auto"
+              sizes="220px"
             />
           </div>
         </div>
