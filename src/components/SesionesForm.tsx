@@ -66,7 +66,7 @@ const TEXT: Record<Locale, Record<string, FieldText>> = {
       summary: "Plan elegido",
       options: [
         "Sesión única: 90 minutos online, $120.000 CLP / US$129 (precio cohorte fundadora)",
-        "Implementación: 4 sesiones de 60 minutos en 30 días, $390.000 CLP / US$429",
+        "Implementación: 4 sesiones de 60 minutos en 30 días, $390.000 CLP / US$429 (precio cohorte fundadora)",
       ],
       emptyOption: "Selecciona un plan",
       error: "Elige un plan.",
@@ -154,7 +154,7 @@ const TEXT: Record<Locale, Record<string, FieldText>> = {
       summary: "Chosen plan",
       options: [
         "Single session: 90 minutes online, US$129 / $120,000 CLP (founding cohort price)",
-        "Implementation: 4 sessions of 60 minutes over 30 days, US$429 / $390,000 CLP",
+        "Implementation: 4 sessions of 60 minutes over 30 days, US$429 / $390,000 CLP (founding cohort price)",
       ],
       emptyOption: "Select a plan",
       error: "Choose a plan.",

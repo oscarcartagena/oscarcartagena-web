@@ -336,7 +336,7 @@ const es = {
       tag: "8 cupos · cohorte fundadora",
       name: "Sesión 1 a 1",
       desc: "90 minutos online, tu problema como único tema.",
-      was: "$160.000 CLP / US$172",
+      was: "$160.000 CLP / US$179",
       wasLabel: "Precio desde la 2ª cohorte:",
       save: "Ahorras $40.000",
       price: "$120.000",
@@ -353,6 +353,9 @@ const es = {
     impl: {
       name: "Implementación",
       desc: "4 sesiones de 60 minutos en 30 días, para implementar y ajustar con resultados reales.",
+      was: "$520.000 CLP / US$572",
+      wasLabel: "Precio desde la 2ª cohorte:",
+      save: "Ahorras $130.000",
       price: "$390.000",
       priceAlt: "CLP / US$429",
       items: [
@@ -456,7 +459,7 @@ const en: typeof es = {
     facts: (
       <>
         <strong>8 spots</strong> · December 21, 2026 to January 16, 2027 ·{" "}
-        <del>US$172</del> <strong>US$129 / $120,000 CLP</strong>
+        <del>US$179</del> <strong>US$129 / $120,000 CLP</strong>
       </>
     ),
     diagramLabel:
@@ -612,9 +615,9 @@ const en: typeof es = {
       tag: "8 spots · founding cohort",
       name: "1-on-1 session",
       desc: "90 minutes online, your problem as the only topic.",
-      was: "US$172 / $160,000 CLP",
+      was: "US$179 / $160,000 CLP",
       wasLabel: "Price from the 2nd cohort:",
-      save: "You save US$43",
+      save: "You save US$50",
       price: "US$129",
       priceAlt: "/ $120,000 CLP",
       items: [
@@ -629,6 +632,9 @@ const en: typeof es = {
     impl: {
       name: "Implementation",
       desc: "4 sessions of 60 minutes over 30 days, to implement and adjust with real results.",
+      was: "US$572 / $520,000 CLP",
+      wasLabel: "Price from the 2nd cohort:",
+      save: "You save US$143",
       price: "US$429",
       priceAlt: "/ $390,000 CLP",
       items: [
@@ -936,15 +942,13 @@ export default function SesionesPage({ locale }: { locale: Locale }) {
                 {i === 0 ? <span className="tag">{c.pricing.main.tag}</span> : null}
                 <h3>{plan.name}</h3>
                 <p className="desc">{plan.desc}</p>
-                {i === 0 ? (
-                  <p className="was">
-                    {c.pricing.main.wasLabel} <del>{c.pricing.main.was}</del>
-                  </p>
-                ) : null}
+                <p className="was">
+                  {plan.wasLabel} <del>{plan.was}</del>
+                </p>
                 <div className="price">
                   {plan.price} <small>{plan.priceAlt}</small>
                 </div>
-                {i === 0 ? <span className="save">{c.pricing.main.save}</span> : null}
+                <span className="save">{plan.save}</span>
                 <ul className="bullets">
                   {plan.items.map((item) => (
                     <li key={item}>{item}</li>
