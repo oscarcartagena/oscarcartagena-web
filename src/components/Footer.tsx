@@ -9,15 +9,33 @@ const companies = [
   { href: "https://multiversica.com/", label: "Multiversica" },
 ];
 
+const labels = {
+  en: {
+    companies: "Companies",
+    home: "Home",
+    who: "Who am I?",
+    what: "What have I done?",
+    talk: "Let's talk",
+  },
+  es: {
+    companies: "Empresas",
+    home: "Inicio",
+    who: "¿Quien soy?",
+    what: "¿Qué he hecho?",
+    talk: "Conversemos",
+  },
+};
+
 export default function Footer({ locale }: { locale: Locale }) {
   const home = locale === "en" ? "/" : "/es/home/";
+  const t = labels[locale];
 
   return (
     <footer className="bg-[#333] text-white/60">
       <div className="site-container grid gap-10 py-16 md:grid-cols-3">
         <div>
           <h5 className="mb-4 text-[13px] font-extrabold tracking-[0.18em] uppercase text-white">
-            Empresas
+            {t.companies}
           </h5>
           <ul className="space-y-2 text-[15px]">
             {companies.map((c) => (
@@ -41,24 +59,24 @@ export default function Footer({ locale }: { locale: Locale }) {
           <ul className="space-y-2 text-[15px]">
             <li>
               <Link href={home} className="hover:text-white">
-                Inicio
+                {t.home}
               </Link>
             </li>
             <li>
               <Link href={`${home}#quien-soy`} className="hover:text-white">
-                ¿Quien soy?
+                {t.who}
               </Link>
             </li>
             <li>
               <Link href={`${home}#que-he-hecho`} className="hover:text-white">
-                ¿Qué he hecho?
+                {t.what}
               </Link>
             </li>
           </ul>
         </div>
         <div>
           <h5 className="mb-4 text-[13px] font-extrabold tracking-[0.18em] uppercase text-white">
-            Conversemos
+            {t.talk}
           </h5>
           <p className="text-[15px]">
             <a href="mailto:oscar@augexp.com" className="hover:text-white">

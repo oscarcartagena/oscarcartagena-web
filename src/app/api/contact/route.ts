@@ -23,7 +23,9 @@ export async function POST(request: Request) {
 
   const subject = message.startsWith("Postulación:")
     ? `Postulación sesiones 1 a 1: ${name}`
-    : `Contacto web: ${name}`;
+    : message.startsWith("Application:")
+      ? `Postulación sesiones 1 a 1 (EN): ${name}`
+      : `Contacto web: ${name}`;
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",

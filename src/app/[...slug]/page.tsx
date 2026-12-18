@@ -25,6 +25,7 @@ export function generateStaticParams() {
     "/",
     "/conferences",
     "/contact-me",
+    "/sessions",
     "/es/home",
     "/es/conferencias",
     "/es/contacto",

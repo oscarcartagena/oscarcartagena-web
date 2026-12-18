@@ -7,6 +7,7 @@ export const navByLocale: Record<
   en: [
     { href: "/", label: "Home" },
     { href: "/conferences/", label: "Conferences" },
+    { href: "/sessions/", label: "1-on-1 Sessions" },
     { href: "/category/blog-en/", label: "Blog" },
     { href: "/contact-me/", label: "Contact me" },
   ],
@@ -24,24 +25,16 @@ export function counterpartPath(pathname: string, locale: Locale) {
     ["/", "/es/home/"],
     ["/conferences/", "/es/conferencias/"],
     ["/contact-me/", "/es/contacto/"],
+    ["/sessions/", "/es/sesiones/"],
     ["/category/blog-en/", "/es/category/blog-es/"],
     ["/blog-en/", "/es/blog-es/"],
     ["/speaker/", "/es/charlas/"],
   ];
 
-  if (locale === "en") {
-    const match = pairs.find(([en]) => pathname === en || pathname.startsWith(en));
-    if (match) {
-      if (pathname === match[0]) return match[1];
-      return pathname.replace(match[0], match[1]);
-    }
-    return "/es/home/";
-  }
-
-  const match = pairs.find(([, es]) => pathname === es || pathname.startsWith(es));
-  if (match) {
-    if (pathname === match[1]) return match[0];
-    return pathname.replace(match[1], match[0]);
-  }
-  return "/";
+  const [from, to] = locale === "en" ? [0, 1] : [1, 0];
+  const exact = pairs.find((p) => pathname === p[from]);
+  if (exact) return exact[to];
+  const prefix = pairs.find((p) => p[from] !== "/" && pathname.startsWith(p[from]));
+  if (prefix) return pathname.replace(prefix[from], prefix[to]);
+  return locale === "en" ? "/es/home/" : "/";
 }
