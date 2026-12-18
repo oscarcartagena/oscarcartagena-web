@@ -28,6 +28,7 @@ export function generateStaticParams() {
     "/es/home",
     "/es/conferencias",
     "/es/contacto",
+    "/es/sesiones",
   ]);
 
   const paths = [

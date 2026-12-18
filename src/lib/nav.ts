@@ -13,6 +13,7 @@ export const navByLocale: Record<
   es: [
     { href: "/es/home/", label: "Inicio" },
     { href: "/es/conferencias/", label: "Conferencias" },
+    { href: "/es/sesiones/", label: "Sesiones 1 a 1" },
     { href: "/es/category/blog-es/", label: "Blog" },
     { href: "/es/contacto/", label: "Contáctame" },
   ],
