@@ -48,8 +48,6 @@ const copy = {
     rageBody:
       "Platforms learned that outrage pays, then rewired the world to deliver it. This book names that architecture, follows the money, and maps a way out.",
     rageCta: "Go to rageketing.com",
-    mentoring: "MENTORING",
-    mentoringBody: "Through ADPList you can schedule 1-on-1 mentoring sessions with me for free.",
     initiatives: "MY INITIATIVES",
     conexion: "CONEXIÓN LATINA",
     conexionBody:
@@ -165,8 +163,6 @@ const copy = {
     rageBody:
       "Las plataformas aprendieron que la rabia paga, y reconfiguraron el mundo para entregártela. Este libro nombra esa arquitectura, sigue el dinero y traza una salida.",
     rageCta: "Entra a rageketing.com",
-    mentoring: "MENTORÍAS",
-    mentoringBody: "A través de ADPList puedes agendar mentorías gratuitas 1-a-1 conmigo.",
     initiatives: "MIS INICIATIVAS",
     conexion: "CONEXIÓN LATINA",
     conexionBody:
@@ -379,28 +375,6 @@ export default function HomePage({ locale, posts }: { locale: Locale; posts: Pos
               height={550}
               className="w-full h-auto"
               sizes="220px"
-            />
-          </div>
-        </div>
-      </section>
-
-      <section
-        className="relative text-white py-16"
-        style={{
-          backgroundImage:
-            "linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), url('/images/2024/07/2024-07-10-19.08.18.jpg')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
-      >
-        <div className="site-container">
-          <h2 className="section-title text-white">{t.mentoring}</h2>
-          <p className="mt-3 mb-8 text-white/95">{t.mentoringBody}</p>
-          <div className="bg-white rounded-xl overflow-hidden max-w-4xl mx-auto min-h-[420px]">
-            <iframe
-              title="ADPList"
-              src="https://adplist.org/widgets/booking?src=oscar-cartagena-lagos"
-              className="w-full h-[520px] border-0"
             />
           </div>
         </div>
